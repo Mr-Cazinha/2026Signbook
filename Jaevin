@@ -1,0 +1,29 @@
+<html>
+<head>
+<style>
+body {
+  background-color: maroon;
+}
+
+h1 {
+  color:purple;
+  text-align: right;
+  font-style: italic;
+
+}
+
+p {
+  font-family: baskerville;
+  font-size: 60px;
+  color: purple;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<h1>Name</h1>
+<p>Jaevin Kim.</p>
+
+</body>
+</html>
