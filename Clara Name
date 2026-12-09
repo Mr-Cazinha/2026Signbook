@@ -3,7 +3,7 @@
 <head>
 <style>
 
-p {
+#claraking p{
 color: yellow;
 font-family: cursive;
 font-size: 13px;
@@ -13,7 +13,7 @@ font-weight: bold;
 </head>
 <body>
 
-<p>Clara King.</p>
+<p id="claraking">Clara King</p>
 
 </body>
 </html>
