@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+#claraking p{
+color: yellow;
+font-family: cursive;
+font-size: 13px;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<p id="claraking">Clara King</p>
+
+</body>
+</html>
